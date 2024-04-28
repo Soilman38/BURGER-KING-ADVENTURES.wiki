@@ -1,1 +1,1 @@
-te
+Burger King Adventures was created on February 9th, 2024 by a Swedish guy named Jäx Pedigo (Soilman38). The Game is currently in update 0.692 as of April 27th, 2024.`j`
