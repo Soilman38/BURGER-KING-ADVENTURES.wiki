@@ -1,0 +1,1 @@
+Update 0.692 is a minor update to Burger King Adventures. The update was released on April 27th, 2024, and it added a dedication button, a new minigame, and 3 new slides. It also fixed a bug that prevented the player from playing the game.
