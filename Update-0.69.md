@@ -1,0 +1,1 @@
+Update 0.69 was the 69th major update to burger king adventures and was released on April 26th, 2024. It added 17 new slides, a new minigame, some bugfixing, new fonts (Pusab and Oxygene 1), and a social media button. Currently, the only social media there is is their youtube page.
